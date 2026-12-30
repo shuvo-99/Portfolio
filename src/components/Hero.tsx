@@ -34,7 +34,8 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
             </span>
-            Currently at The Product Dev · BRAC University
+            {/* Currently at The Product Dev · BRAC University */}
+            Currently at BRAC University
           </motion.div>
 
           <motion.p
@@ -130,8 +131,8 @@ function CodeCard() {
             = {"{"}
             {"\n"}
             {"  "}role: <span className={s}>&quot;Software Engineer&quot;</span>,
-            {"\n"}
-            {"  "}company: <span className={s}>&quot;The Product Dev&quot;</span>,
+            {/* {"\n"} */}
+            {/* {"  "}company: <span className={s}>&quot;The Product Dev&quot;</span>, */}
             {"\n"}
             {"  "}teaches: <span className={s}>&quot;SWE @ BRAC University&quot;</span>,
             {"\n"}
@@ -139,8 +140,8 @@ function CodeCard() {
             <span className={s}>&quot;BigQuery&quot;</span>,{" "}
             <span className={s}>&quot;Next.js&quot;</span>],
             {"\n"}
-            {"  "}focus: <span className={s}>&quot;Financial analytics&quot;</span>,
-            {"\n"}
+            {/* {"  "}focus: <span className={s}>&quot;Financial analytics&quot;</span>, */}
+            {/* {"\n"} */}
             {"}"};
           </code>
         </pre>
