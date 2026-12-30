@@ -21,31 +21,31 @@ interface Job {
 const VISIBLE_BULLETS = { current: 3, past: 2 };
 
 const jobs: Job[] = [
-  {
-    title: "Software Engineer",
-    company: "The Product Dev",
-    companyUrl: "https://theproductdev.com/",
-    product: "Acctuate: financial analytics & reporting",
-    period: "Jun 2026 — Present",
-    tags: [
-      "Python",
-      "Flask",
-      "SQLAlchemy",
-      "PostgreSQL",
-      "BigQuery",
-      "GCP",
-      "AWS Cognito",
-      "Docker",
-      "Sentry",
-    ],
-    highlights: [
-      "Build and maintain REST endpoints for Acctuate's financial analytics API, covering ARR, cohort retention, deferred revenue, cash flow, balance sheet, AR/AP aging, headcount and sales pipeline. Delivered 100+ tickets (~530 commits) in 5 months.",
-      "Built the ARR analytics endpoints on BigQuery views: customer movement (new, expansion, contraction, churn, winback), customer waterfall, up-for-renewal share of total ARR, cohort drill-downs and product filtering.",
-      "Delivered the customer deposits module end to end (database model and migration, BigQuery loader, schedule builder and API), plus the data loaders that sync BigQuery into Cloud SQL.",
-      "Improved production reliability: fixed a database connection leak, added Sentry error logging, fixed Decimal-to-float serialization in financial outputs, fixed auth ordering in the AWS Cognito delegated login, and hardened bulk date-range updates with row locking and fiscal-period rollover.",
-      "Grew the unittest suite (now 54 test files) alongside new features, wrote the team's Data API QC guideline, and kept the API documentation up to date.",
-    ],
-  },
+  // {
+  //   title: "Software Engineer",
+  //   company: "The Product Dev",
+  //   companyUrl: "https://theproductdev.com/",
+  //   product: "Acctuate: financial analytics & reporting",
+  //   period: "Jun 2026 — Present",
+  //   tags: [
+  //     "Python",
+  //     "Flask",
+  //     "SQLAlchemy",
+  //     "PostgreSQL",
+  //     "BigQuery",
+  //     "GCP",
+  //     "AWS Cognito",
+  //     "Docker",
+  //     "Sentry",
+  //   ],
+  //   highlights: [
+  //     "Build and maintain REST endpoints for Acctuate's financial analytics API, covering ARR, cohort retention, deferred revenue, cash flow, balance sheet, AR/AP aging, headcount and sales pipeline. Delivered 100+ tickets (~530 commits) in 5 months.",
+  //     "Built the ARR analytics endpoints on BigQuery views: customer movement (new, expansion, contraction, churn, winback), customer waterfall, up-for-renewal share of total ARR, cohort drill-downs and product filtering.",
+  //     "Delivered the customer deposits module end to end (database model and migration, BigQuery loader, schedule builder and API), plus the data loaders that sync BigQuery into Cloud SQL.",
+  //     "Improved production reliability: fixed a database connection leak, added Sentry error logging, fixed Decimal-to-float serialization in financial outputs, fixed auth ordering in the AWS Cognito delegated login, and hardened bulk date-range updates with row locking and fiscal-period rollover.",
+  //     "Grew the unittest suite (now 54 test files) alongside new features, wrote the team's Data API QC guideline, and kept the API documentation up to date.",
+  //   ],
+  // },
   {
     title: "Full Stack Software Engineer",
     company: "ILM AI Ltd",

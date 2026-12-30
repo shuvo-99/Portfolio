@@ -13,8 +13,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// const description =
+//   "Md. Anonto Shuvo: software engineer at The Product Dev building financial analytics APIs with Python and BigQuery, previously AI-powered ed-tech, and adjunct lecturer at BRAC University.";
 const description =
-  "Md. Anonto Shuvo: software engineer at The Product Dev building financial analytics APIs with Python and BigQuery, previously AI-powered ed-tech, and adjunct lecturer at BRAC University.";
+  "Md. Anonto Shuvo: adjunct lecturer at BRAC University.";
 
 export const metadata: Metadata = {
   title: "Shuvo | Software Engineer & Adjunct Lecturer",
